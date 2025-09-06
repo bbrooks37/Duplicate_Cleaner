@@ -1,0 +1,15 @@
+--- Duplicate Files ---
+
+Group:
+C:/Users/patpa/Classic-8-Ball-Pool\.git\logs\HEAD
+C:/Users/patpa/Classic-8-Ball-Pool\.git\logs\refs\heads\master
+C:/Users/patpa/Classic-8-Ball-Pool\.git\logs\refs\remotes\origin\HEAD
+
+Group:
+C:/Users/patpa/Classic-8-Ball-Pool\assets\sprites\favicon.png
+C:/Users/patpa/Classic-8-Ball-Pool\assets\sprites\spr_redBall2.png
+
+--- Clutter Files ---
+C:/Users/patpa/Classic-8-Ball-Pool\assets\sounds\BallsCollide.wav (0.15 MB) - Media
+C:/Users/patpa/Classic-8-Ball-Pool\assets\sounds\Hole.wav (0.33 MB) - Media
+C:/Users/patpa/Classic-8-Ball-Pool\assets\sounds\Strike.wav (0.13 MB) - Media
